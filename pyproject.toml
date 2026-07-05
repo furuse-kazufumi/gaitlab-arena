@@ -1,0 +1,38 @@
+[project]
+name = "gaitlab"
+version = "0.1.0"
+description = "Drive real robots (MuJoCo Menagerie quadrupeds & industrial arms) on CPU — robot sumo, a fighting game, and production-line demos"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "furuse-kazufumi" }]
+keywords = [
+    "mujoco", "robotics", "menagerie", "simulation",
+    "quadruped", "manipulator", "robot-arm", "sumo",
+]
+classifiers = [
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "mujoco>=3.10",
+    "numpy>=1.24",
+    "imageio>=2.30",
+    "pillow>=10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/furuse-kazufumi/gaitlab-arena"
+Repository = "https://github.com/furuse-kazufumi/gaitlab-arena"
+Issues = "https://github.com/furuse-kazufumi/gaitlab-arena/issues"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["gaitlab", "gaitlab.arena"]

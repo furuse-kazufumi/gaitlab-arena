@@ -1,0 +1,9 @@
+gaitlab (gaitlab-arena)
+Copyright 2026 furuse-kazufumi (FullSense)
+
+Licensed under the Apache License, Version 2.0.
+
+This project loads robot models from MuJoCo Menagerie
+(https://github.com/google-deepmind/mujoco_menagerie), which is licensed
+under the Apache License 2.0 by Google DeepMind. The Menagerie models are
+NOT bundled with this project; users clone them separately.
